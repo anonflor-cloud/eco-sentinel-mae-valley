@@ -7,7 +7,9 @@ Scientific on field research with the help of AI, Claude from Anthropic.
 **Val di Zoldo, Belluno, Italy — Dolomites UNESCO World Heritage Site**
 
 **Flora Cozzi** — Natural Scientist, Ornithologist, Environmentalist, Conservationist
-**Massimo Biancucci** — Entomologist
+
+## 🗺️ Explore EcoSentinel interactively
+[View the StoryMap](https://storymaps.arcgis.com/stories/f87353d3fbe8453daf211266c1bd52df)
 
 *Field observations: [iNaturalist/floracozzi](https://www.inaturalist.org/projects/user/floracozzi)*
 *Data repository: [github.com/anonflor-cloud/eco-sentinel-mae-valley](https://github.com/anonflor-cloud/eco-sentinel-mae-valley)*
