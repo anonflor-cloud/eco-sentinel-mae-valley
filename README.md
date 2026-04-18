@@ -303,6 +303,159 @@ This repository represents the complete independent scientific field record for 
 *Next field visit: March 16, 2026 — post-storm assessment*
 *Priority: Frog spawn condition, stream turbidity recovery, algal mat post-storm status, Points B and C heavy metal sampling when conditions stabilize*
 *Pending: pH strips (ordered), microscope analysis of algal samples, *Viola* sp. identification confirmation, Points B and C heavy metal measurements*
+Part 11 — Spring 2026 Field Record: April 14–18, 2026
+Last updated: April 18, 2026
+April 14, 2026 — Mae' Landslide: Updated Documentation
+Location: Mae' torrent bank, Val di Zoldo
+Observer: Flora Cozzi
+Geomorphological assessment:
+Feature
+Observation
+Landslide type
+Debris slide / shallow translational landslide with secondary channelized debris flow component
+Crown/scarp
+Clearly defined at mid-slope — abrupt soil truncation with exposed subsoil
+Run-out track
+Narrow channelized chute, pale grey linear scar — active or recently reactivated drainage gully, no vegetation re-establishment
+Toe material
+Large red porphyry boulders — indicates entrainment of deep or bedrock-proximal material, not topsoil
+Debris fan
+Reaches Mae' bank directly — torrent actively undercutting toe (positive feedback loop)
+Vegetation in scar
+Pioneer shrubs present — event likely of winter or early spring origin, not entirely fresh
+Status
+Active / unstabilised — ongoing geomorphic hazard
+Water quality impact:
+Mae' torrent showing milky grey turbidity consistent with fine sediment loading from slope material entering channel directly
+Relevant to TDS and turbidity baseline across water quality transect
+Cross-reference with March 15, 2026 brown turbidity event (flashy catchment response)
+Note: First landslide event documented January 20, 2026. April 14 documentation confirms reactivation or continuation of instability. Bank undercutting by torrent is the primary destabilising mechanism — remediation would require hydraulic intervention at toe.
+April 17, 2026 — Botanical Transect Update: Points B and C
+Observer: Flora Cozzi
+New species recorded:
+Species
+Point 0
+Point A
+Point B
+Point C
+Ecological significance
+Euphorbia cyparissias
+—
+—
+✓
+✓
+Ruderal / disturbed ground indicator
+Artemisia vulgaris
+—
+—
+—
+✓
+Nitrophilous / contamination-tolerant
+Galium aparine
+—
+—
+—
+✓
+Nitrophilous / contamination-tolerant
+Updated cumulative botanical contamination gradient:
+Species
+Point 0
+Point A
+Point B
+Point C
+Indicator type
+Tussilago farfara
+leaves only
+—
+✓ (flowering)
+✓ (flowering)
+Nitrogen accumulator / ruderal
+Xanthoria parietina
+—
+—
+—
+✓
+Atmospheric nitrogen deposition
+Euphorbia cyparissias
+—
+—
+✓
+✓
+Ruderal / disturbed ground
+Artemisia vulgaris
+—
+—
+—
+✓
+Nitrophilous
+Galium aparine
+—
+—
+—
+✓
+Nitrophilous
+Interpretation: The spatial distribution of Euphorbia cyparissias — present at B and C, absent at Point Zero and A — independently tracks the contamination gradient established by water chemistry measurements. Combined with Artemisia vulgaris and Galium aparine at Point C, the nitrophilous/ruderal botanical assemblage at the lower transect now comprises five species across three independent ecological guilds (nitrogen accumulator, atmospheric deposition indicator, ruderal, nitrophilous). Each species alone could be explained by local substrate conditions. As an assemblage structured along the documented gradient with Point Zero as clean reference baseline, the pattern is difficult to attribute to chance.
+April 18, 2026 — Point A: Phenological and Biological Record
+Air temperature: 15°C
+Observer: Flora Cozzi
+Phenological records:
+Species
+Observation
+Notes
+Anemone nemorosa
+First flowering confirmed 2026 — dense carpet on forest floor
+Clean upstream reference site. Flowering consistent with 12–16°C daytime thermal stabilisation
+Rana temporaria
+Tadpoles active, healthy appearance
+~35 days post-spawn from March 14, 2026 record. Developmental stage consistent. No visible stress indicators
+Tadpole microhabitat — water quality visual assessment:
+Parameter
+Observation
+Turbidity
+Present — algal growth and organic debris suspended
+Color
+Greenish — active photosynthetic algal bloom (seasonal, shallow pool)
+Surface
+Bubble layer noted top-left of frame — possible decomposition activity. Monitor
+Tadpole behaviour
+Active. No stress behaviour observed
+Lepidoptera record:
+Species
+Date
+Location
+Behaviour
+Notes
+Pieris sp. (cf. rapae / napi)
+April 8–9, 2026
+Near Pieve di Cadore
+Nectaring on Taraxacum officinale
+First of season. Underwing not visible — iNaturalist confirmation pending
+Pieris sp.
+April 18, 2026
+Point A transect
+Increased numbers noted
+—
+Veronica sp.
+April 8–9, 2026
+Near Pieve di Cadore
+—
+Phenological record — small blue flowers in same habitat as Pieris observation
+Multi-Indicator Synthesis — Contamination Gradient, April 2026
+Convergent evidence from independent monitoring lines as of April 18, 2026:
+Water chemistry:
+Elevated TDS readings at Point A (diffuse village runoff from Sommariva identified as likely source)
+Proximity of Points B–C to depurator outflow and plastic industry
+Milky grey Mae' turbidity (April 14) consistent with active sediment loading from landslide
+Macrobiological:
+Salvelinus alpinus juveniles — stress behaviour at Point C (hiding under algal mat)
+Ardea cinerea — absent 2026 after regular May–October 2025 presence. Return/non-return May 2026 remains primary fish population indicator
+Botanical assemblage:
+Five nitrophilous/ruderal species structured along gradient, absent at Point Zero reference baseline (see table above)
+Geomorphological:
+Active landslide delivering sediment load directly to Mae' torrent (documented January 20 and April 14, 2026)
+Chronic flashy turbidity response — degraded catchment indicator (documented March 15, 2026)
+Point Zero retains clean reference status across all indicators. The multi-indicator gradient is the foundation for peer-reviewed publication in preparation with co-investigator Renata Cozzi (genotoxicology, retired professor of biology).
+Next priorities: pH and ammonia strip testing across all transect points — Mae' landslide GPS coordinates (toe and approximate crown elevation) to be added — May field visit: Passo Cibiana butterfly reference site — May meeting with Renata Cozzi: publication planning
 April 14, 2026 — Mae' Landslide Documentation
 Location: Mae' torrent, Val di Zoldo
 Observer: Flora Cozzi
