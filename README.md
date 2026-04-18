@@ -303,4 +303,80 @@ This repository represents the complete independent scientific field record for 
 *Next field visit: March 16, 2026 — post-storm assessment*
 *Priority: Frog spawn condition, stream turbidity recovery, algal mat post-storm status, Points B and C heavy metal sampling when conditions stabilize*
 *Pending: pH strips (ordered), microscope analysis of algal samples, *Viola* sp. identification confirmation, Points B and C heavy metal measurements*
-
+April 14, 2026 — Mae' Landslide Documentation
+Location: Mae' torrent, Val di Zoldo
+Observer: Flora Cozzi
+Geomorphological observation:
+Landslide type: debris slide / shallow translational landslide with secondary channelized debris flow component
+Clearly defined crown/scarp visible at mid-slope with abrupt soil truncation and exposed subsoil
+Narrow channelized run-out track with pale grey linear scar suggesting repeated flushing — active or recently reactivated drainage gully
+Large red porphyry boulders at toe, indicating entrainment of deep or bedrock-proximal material
+Debris fan reaching Mae' bank directly; torrent actively undercutting toe (positive feedback loop — ongoing geomorphic hazard)
+Pioneer shrubs visible within scar: event likely of winter or early spring origin
+Active chute shows no vegetation re-establishment — continued active movement or recent reactivation
+Water quality:
+Mae' torrent showing milky grey turbidity consistent with fine sediment loading from slope material
+Relevant to water quality transect monitoring
+Status: Flagged as active/unstabilised — ongoing monitoring required
+April 17, 2026 — Botanical Transect, Points B and C
+Observer: Flora Cozzi
+Species records:
+Species
+Point 0
+Point A
+Point B
+Point C
+Notes
+Euphorbia cyparissias
+—
+—
+✓
+✓
+Ruderal/disturbed ground indicator
+Artemisia vulgaris
+—
+—
+—
+✓
+Nitrophilous/contamination-tolerant
+Galium aparine
+—
+—
+—
+✓
+Nitrophilous/contamination-tolerant
+Interpretation:
+Distribution of Euphorbia cyparissias (present at B and C, absent at Point Zero and A) is consistent with the established contamination gradient. Together with Artemisia vulgaris and Galium aparine at Point C, this reinforces the multi-indicator botanical assemblage documenting habitat degradation in the lower transect. Cross-reference with previously documented Tussilago farfara (flowering at C, leaves only at Point Zero) and Xanthoria parietina (atmospheric nitrogen deposition near plastic industry).
+April 18, 2026 — Point A
+Air temperature: 15°C
+Observer: Flora Cozzi
+Phenological records:
+Species
+Observation
+Notes
+Anemone nemorosa
+First flowering confirmed — dense carpet on forest floor
+2026 phenological record
+Rana temporaria
+Tadpoles active, healthy appearance
+~35 days post-spawn from March 14 record; developmental stage consistent
+Water quality — tadpole microhabitat:
+Water turbid with algal growth and organic debris
+Bubble layer noted (possible decomposition activity — monitor)
+Tadpole behaviour: active, no visible stress indicators
+Lepidoptera:
+Pieris sp. (cf. rapae / napi, TBC via iNaturalist) — increased numbers noted
+First seasonal record: April 8/9, near Pieve di Cadore, nectaring on Taraxacum officinale
+Veronica sp. also noted at that location (April 8/9 phenological record)
+Multi-Indicator Summary — Contamination Gradient Status (updated April 2026)
+Convergent evidence across independent monitoring lines:
+Water chemistry: Elevated TDS; proximity to depurator outflow and plastic industry
+Macrobiological: Salvelinus alpinus juveniles stress behaviour; Ardea cinerea absent 2026 (present 2025)
+Botanical assemblage (Point C / lower transect):
+Tussilago farfara — flowering (vs. leaves only at Point Zero)
+Xanthoria parietina — atmospheric nitrogen deposition confirmed
+Artemisia vulgaris — nitrophilous indicator
+Galium aparine — nitrophilous indicator
+Euphorbia cyparissias — ruderal/disturbed ground indicator (also at Point B)
+Geomorphological: Active landslide delivering sediment load directly to Mae' torrent
+Point Zero remains uncontaminated reference baseline. Multi-indicator gradient structure is robust and publication-ready for cross-referencing against water chemistry data.
